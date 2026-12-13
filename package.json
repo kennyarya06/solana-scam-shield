@@ -1,0 +1,12 @@
+{
+  "name": "solana-scam-shield",
+  "version": "1.0.0",
+  "description": "Cek token Solana sebelum klaim airdrop — skor risiko 0-100 + memo Bahasa Indonesia dari data CoinGecko/GeckoTerminal dan Solana RPC read-only.",
+  "type": "commonjs",
+  "bin": { "scam-shield": "scam-shield.js" },
+  "scripts": {
+    "demo": "node scam-shield.js DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
